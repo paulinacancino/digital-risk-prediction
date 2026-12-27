@@ -35,3 +35,5 @@ python app.py
 Then open http://127.0.0.1:5000
 
 ## ✦ Note
+
+The app interface is in Spanish. This is an academic project and its results are not a medical or psychological diagnosis.
