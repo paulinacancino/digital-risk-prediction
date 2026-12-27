@@ -1,5 +1,7 @@
 # 🧠 Digital Risk Prediction
 
+🏆 **1st place winner at Modelatón, a machine learning modeling competition**
+
 **EquilibrIA Digital** is a web app that estimates a person's digital risk level from their social media habits, using a machine learning model.
 
 ![Home page](images/risk-home.png)
@@ -36,4 +38,4 @@ Then open http://127.0.0.1:5000
 
 ## ✦ Note
 
-The app interface is in Spanish. This is an academic project and its results are not a medical or psychological diagnosis.
+The app interface is in Spanish. Results are estimates and are not a medical or psychological diagnosis.
