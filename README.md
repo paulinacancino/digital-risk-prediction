@@ -4,6 +4,10 @@
 
 **EquilibrIA Digital** is a web app that estimates a person's digital risk level from their social media habits, using a machine learning model.
 
+### 🔗 [Try the live demo](https://prediccion-riesgo-digital.onrender.com/)
+
+*The first load may take up to a minute while the server wakes up.*
+
 ![Home page](images/risk-home.png)
 
 ## ✦ Features
